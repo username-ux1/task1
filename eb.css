@@ -1,0 +1,83 @@
+
+input[type="number"], select {
+  padding: 12px;
+  border: 0.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  background: #fff;
+  transition: 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+::placeholder {
+  color: #888;
+}
+
+
+body {
+  margin: 0;
+  background: #fff;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+header {
+  width: 100%;
+  text-align: center;
+  margin-top: 40px;
+}
+
+
+main {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  margin-top: 30px;
+  width: 420px;
+  text-align: center;
+}
+
+
+h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: linear-gradient(90deg, #c9b8cc, #c2beb4);
+  display: block;
+  margin: 10px auto;
+  border-radius: 2px;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;   /* allows rounded corners */
+  border-spacing: 0;
+  font-size: 15px;
+  margin-bottom: 20px;
+  border-radius: 18px;         
+  overflow: hidden;           
+}
+
+table th, table td {
+  border: 1px solid #ffffff;
+  padding: 12px;
+}
+
+
+table th {
+  font-weight: 600;
+  background: rgb(186, 228, 230);           
+}
+
+
+#result {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #555;
+}

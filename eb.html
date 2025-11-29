@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BILL</title>
+    <link rel="stylesheet" type="text/css" href="./eb.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+<p><b>2500030334 Roshini</b></p>
+  <h2> ELECTRICITY BILL CALCULATOR</i></h2>
+  
+ 
+    </header>
+    
+    <main>
+         <h4>CURRENT TARIFF TABLE</h4>
+  <table border:10>
+    <tr>
+        <th>UNITS</th>
+        <th>RATE PER UNIT</th>
+    </tr>
+    <tr>
+        <td>0-100</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>101-200</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>201 and above</td>
+        <td>10</td>
+    </tr>
+  </table>
+<input type="number" id="num1" placeholder="Enter units consumed">
+<button onclick="calculate()">result</button>
+<h4 id="result">AMOUNT:</h4>
+</main>
+    <script src="./eb.js"></script>
+</body>
+</html>
